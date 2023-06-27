@@ -38,5 +38,5 @@ ACUITY's visual analytics capabilities expedite the hypothesis generation proces
 ### Streamlined Collaboration:
 ACUITY's collaborative access control feature streamlines teamwork by providing appropriate access levels to each team member. This ensures that team members can collaborate efficiently, share insights, and collectively analyze data, leading to improved research outcomes.
 
-Data Security and Privacy:
+### Data Security and Privacy:
 By implementing role-based access controls and granular permissions, ACUITY prioritizes data security and privacy. Sensitive or confidential data can be restricted to authorized personnel, ensuring compliance with data protection regulations and safeguarding the integrity of clinical trial information.
