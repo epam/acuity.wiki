@@ -9,8 +9,6 @@ ACUITY offers a wide range of interactive visualizations that allow users to exp
 ### Individual Subject Analysis:
 ACUITY enables researchers to delve into individual subject-level data, offering a granular view of patients characteristics, treatments, and outcomes. This capability is particularly valuable for personalized medicine research and understanding patient responses to specific interventions or therapies.
 
-https://github.com/epam/acuity/wiki/VA-Security-(User-Access-Settings-Application)
-
 ### Study Population Analysis:
 In addition to individual subject analysis, ACUITY empowers researchers to analyze data at the study population level. Users can visualize aggregated data to identify overall trends, compare treatment groups, and evaluate the impact of various factors on trial outcomes. This population-level analysis helps in drawing broader conclusions and making evidence-based decisions.
 
