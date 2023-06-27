@@ -1,5 +1,5 @@
 ACUITY is a powerful and user-friendly visual analytics system designed specifically for clinical trials. It provides researchers and analysts with a comprehensive set of data-driven interactive visualizations, enabling them to explore and generate hypotheses at both individual subject and study population levels. ACUITY leverages open-source technologies and incorporates advanced data visualization techniques to enhance the efficiency and effectiveness of clinical trial analysis.
-ACUITY understands the importance of collaboration and ensures that clinical teams can work together effectively by providing appropriate access levels to team members. ACUITY allows different stakeholders, including researchers, clinicians, statisticians, and data scientists, to collaborate seamlessly within the ACUITY platform.
+Our team understands the importance of collaboration and ensures that clinical teams can work together effectively by providing appropriate access levels to team members. Therefore our application allows different stakeholders, including researchers, clinicians, statisticians, and data scientists, to collaborate seamlessly within the ACUITY platform.
 
 # Key Features:
 
