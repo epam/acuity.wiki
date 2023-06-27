@@ -42,6 +42,8 @@ ACUITY's collaborative access control feature streamlines teamwork by providing 
 By implementing role-based access controls and granular permissions, ACUITY prioritizes data security and privacy. Sensitive or confidential data can be restricted to authorized personnel, ensuring compliance with data protection regulations and safeguarding the integrity of clinical trial information.
 
 
+# Key components
+
 ACUITY is built upon three key components that work synergistically to enhance data exploration, collaboration, and decision-making:
 
 [VA Security (User Access Settings Application)](https://github.com/epam/acuity/wiki/VA-Security-(User-Access-Settings-Application))
