@@ -1,7 +1,7 @@
 
 VA Security is a crucial component of ACUITY that focuses on user access settings and security. It provides a comprehensive set of features and functionalities to manage user permissions, ensuring appropriate access levels to different areas of the system based on roles and responsibilities.
 
-### # Set up System Administrators
+### Set up System Administrators
 VA Security allows designated users to set up System Administrators, who have elevated privileges and control over the overall system configuration and user access settings. System Administrators play a critical role in ACUITY, as they have the responsibility of managing user accounts, roles, and permissions within the system. They are granted elevated privileges and hold the key to configuring and maintaining ACUITY's functionalities. One of the distinctive aspects of System Administrators is their exclusive access to the Admin UI. The Admin UI serves as a centralized control panel for managing various aspects of ACUITY, including data mapping, loading, and system configurations. Only System Administrators are granted access to this interface, ensuring a centralized and controlled environment for system administration.
 
 ### Review User's Access
