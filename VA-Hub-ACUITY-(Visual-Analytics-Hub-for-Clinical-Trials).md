@@ -1,5 +1,5 @@
 VA Hub ACUITY is a component of the ACUITY system that provides a rich set of data-driven interactive visualizations. It serves as a hub for early data exploration and hypothesis generation, facilitating timely and effective decision-making for clinical trials. VA Hub ACUITY offers nearly real-time access to emerging data, enabling all members of the research team to gain valuable insights and contribute to the research process.
-Clinicians, Data Managers, Translational Scientists, Data Scientists, Toxicologists, and any study personnel involved in clinical trials can benefit from the capabilities of VA Hub ACUITY: 
+Clinicians, Data Managers, Translational Scientists, Data Scientists, Toxicologists, and any study personnel involved in clinical trials can benefit from the capabilities of VA Hub ACUITY.
 
 ### Visualizations of Data
 VA Hub ACUITY presents a variety of visualizations, such as box plots, line plots, and bar charts, among others. These visualizations offer a graphical representation of the data, allowing users to identify patterns, trends, and outliers easily. The visualizations provide a comprehensive overview of the data, facilitating data exploration and hypothesis generation.
