@@ -22,7 +22,7 @@ volumes:
 
 When using this configuration you should put desired files inside `path: `folder.
 
-![dir_structure](uploads/local-file-admin-manual/structure.png)
+![dir_structure](uploads/images/local-file-admin-manual/structure.png)
 
 When starting an application you should enable `local-storage` profile. You could do that by adding it in corresponding `.env` file
 of `acuity-docker` project. By default it is enabled in `.env.dev` file
@@ -34,9 +34,9 @@ STORAGE_PROFILE=local-storage
 
 When the project starts, you could navigate to mapping menu of AdminUI and manually enter the direction of your local file 
 
-![mapping](uploads/local-file-admin-manual/mapping.png)
+![mapping](uploads/images/local-file-admin-manual/mapping.png)
 
 For choosing a path please, use `prefix` mentioned in `admin-local-storage.yml` config file.
 Example:
-![path](uploads/local-file-admin-manual/path.png)
+![path](uploads/images/local-file-admin-manual/path.png)
 this type of mapping will give AdminUI root content of mapped directory

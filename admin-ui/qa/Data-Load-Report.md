@@ -18,10 +18,10 @@ name in the file does not exist)
 
 Data load summary section on the top of the page displays to a user information on 3 last uploads. 
 The following upload statuses are available here: 
-* ![completed](uploads/f471c2fe99eab30be35c8639e751e95c/completed.JPG)- ETL job completed without errors/warnings (no error types 1-6); 
-* ![completed_1](uploads/454b22dba6f1ae80e1a0e33ef976370a/completed_1.JPG)- ETL job completed with warnings (any error of type 5-6 was detected); 
-* ![skipped](uploads/8f1cb0061951a43018a5f8d1ca8b4668/skipped.JPG)- scheduled ETL job was skipped because source data was unchanged; 
-* ![failed](uploads/428a41f1ce878c3dcbf4bfefe778768c/failed.JPG)- ETL job failed (any error of type 1-4 was detected). 
+* ![completed](uploads/how-to/completed.JPG)- ETL job completed without errors/warnings (no error types 1-6); 
+* ![completed_1](uploads/how-to/completed_1.JPG)- ETL job completed with warnings (any error of type 5-6 was detected); 
+* ![skipped](uploads/how-to/skipped.JPG)- scheduled ETL job was skipped because source data was unchanged; 
+* ![failed](uploads/how-to/failed.JPG)- ETL job failed (any error of type 1-4 was detected). 
 If a user selects a particular upload in the list, upload details are displayed in the lower part of the page as a set of reports. 
 
 If a user selects a particular upload in the list, upload details are displayed in the lower part of the page as a set of reports. 
