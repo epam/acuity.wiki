@@ -1,4 +1,4 @@
-### You might want to supply AdminUI application with source files fetched from local machine, for instance, on local start up
+You might want to supply AdminUI application with source files fetched from local machine, for instance, on local start up
 
 To do that you should:
 1. Navigate to `acuity-docker` repository.

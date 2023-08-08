@@ -24,7 +24,6 @@ CRUD Dataset Mappings: The Admin UI enables users to perform CRUD operations (Cr
 The Admin UI component of ACUITY empowers researchers and data managers to efficiently handle clinical trial data, create and manage datasets, perform data mapping, run ETL processes, manipulate data, and define patient cohorts. It enhances data management capabilities, streamlines data processing, and ensures data quality and integrity for further analysis within ACUITY.
 
 ## Main UI details
-ß
 ![Admin](uploads/images/admin/AdminUI.png)
 
 - Summary page with dependent boxes. 
