@@ -3,7 +3,7 @@ Trellising component (`<trellising-component>`) encapsulates all trellising and 
 
 ## Component structure
 Trellising component consists of a set of sub-components, each responsible for a particular trellising control:  
-* ['GridComponent'](./trellising/VAHub-Front-End-Trellising-Grid-Component) displays trellised plots
+* ['GridComponent'](./VAHub-Front-End-Trellising-Grid-Component) displays trellised plots
 * 'TrellisingLegendComponent' is responsible for showing summary with plots legends
 * 'YZoomComponent' and 'XZoomComponent' are displaying gray vertical and horizontal sliders responsible for zoom and offset
 * 'YAxisLabelComponent' ('NewYAxisLabelComponent') and 'XAxisLabelComponent' ('NewXAxisLabelComponent') display labels and settings controls for Y and X axis. Using 'New...' prefix is explained later in section [New Approach Tabs and Old Approach Tabs](#new-approach-tabs-and-old-approach-tabs)
@@ -50,5 +50,5 @@ For example, you may see it in the following places:
 * [TBA]
 
 ## See also
-* [Grid Component](./trellising/VAHub-Front-End-Trellising-Grid-Component)
-* [Plot Component](./trellising/VAHub-Front-End-Trellising-Plot-Component)
+* [Grid Component](./VAHub-Front-End-Trellising-Grid-Component)
+* [Plot Component](./VAHub-Front-End-Trellising-Plot-Component)

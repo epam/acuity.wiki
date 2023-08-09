@@ -69,9 +69,9 @@ Below is the list of `/app` inner directories and description of their contents.
 |/common         | components/directives/pipes/services etc used by more then one component/service;<br/>contains `/trellising` directory and [Trellising Component](./VAHub-Front-End-Trellising-Component) responsible for displaying all plots in the system |
 |/configuration  | configuration service used to fetch environment settings (see [TODO: VAHub Branding](./VAHub-Branding))  |
 |/data           | services for fetching data from the back end using HTTP requests<br/>organized by \<plugin name\>/\<plot type\><br/>(see [State Management and Data Retrieval](./VAHub-State-Management-and-Data-Retrieval)) |
-|/filters        | all code related to filtering component and filtering functionality<br/>(see [TODO: Filtering Architecture Overview]()) |
+|/filters        | all code related to filtering component and filtering functionality<br/>(see [TODO: Filtering Architecture Overview](./VAHub-Filtering-Architecture-Overview)) |
 |/nav            | navigation components (top navigation bar, left side navigation bar with plugins list, on-screen help)|
-|/plugins        | components for rendering [plugins](/vahub/front-end/VAHub-Front-End-Plugins) |
+|/plugins        | components for rendering [plugins](./VAHub-Front-End-Plugins) |
 |/resolvers      | router resolvers (see [Angular Docs: Angular Router Resolve](https://angular.io/api/router/Resolve)) |
 |/security       | services for checking user permissions for viewing a dataset |
 |/session        | services for user authentication and session maintenance<br/>(see [Authentication and Security](./VAHub-Front-End-Authentication-and-Security)) |

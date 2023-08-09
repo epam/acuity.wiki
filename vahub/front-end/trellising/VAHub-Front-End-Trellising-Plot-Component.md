@@ -4,7 +4,7 @@ A type of chart the component will show is specified in the property 'plotType' 
 Possible plot type values are listed in the 'PlotType' enum in `/src/app/common/trellising/store/ITrellising.ts`.
 See table with illustrations of plot types below.
 
-A particular plot's 'plotType' property is set on the front end side after getting plot data from the server. Each plugin tab has its own class responsible for getting plot data located in `/src/app/data` directory (see 'Fetching Data from Back End' section on [Trellising component](/vahub/front-end/VAHub-Front-End-Trellising-Component) page). You may check getPlotData() method of any of these classes to get the idea. E.g for class 'AesBarChartHttpService' you may see the following code in getPlotData() method:
+A particular plot's 'plotType' property is set on the front end side after getting plot data from the server. Each plugin tab has its own class responsible for getting plot data located in `/src/app/data` directory (see 'Fetching Data from Back End' section on [Trellising component](./VAHub-Front-End-Trellising-Component) page). You may check getPlotData() method of any of these classes to get the idea. E.g for class 'AesBarChartHttpService' you may see the following code in getPlotData() method:
 ```
 this.http.post(path, data)
     .map((response) => {

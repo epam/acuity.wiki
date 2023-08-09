@@ -27,5 +27,5 @@ Component inputs:
 The number of grid rows to display is calculated using 'actualLimit' and 'columns' parameters
 
 ## See also
-* [Trellising Component](../VAHub-Front-End-Trellising-Component)
+* [Trellising Component](./VAHub-Front-End-Trellising-Component)
 * [Plot Component](./VAHub-Front-End-Trellising-Plot-Component)
