@@ -46,7 +46,7 @@ By implementing role-based access controls and granular permissions, ACUITY prio
 
 ACUITY is built upon three key components that work synergistically to enhance data exploration, collaboration, and decision-making:
 
-[VA Security (User Access Settings Application)](https://github.com/epam/acuity/wiki/VA-Security-(User-Access-Settings-Application))
+[VASecurity (User Access Settings Application)](https://github.com/epam/acuity/wiki/VA-Security-(User-Access-Settings-Application))
 
 [Admin UI (Clinical Data Mapping and Loading Application)](https://github.com/epam/acuity/wiki/Admin-UI-(Clinical-Data-Mapping-and-Loading-Application))
 
