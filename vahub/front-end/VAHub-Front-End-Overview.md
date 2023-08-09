@@ -66,7 +66,7 @@ Below is the list of `/app` inner directories and description of their contents.
 | ---  | --- |
 |/about<br/>/home<br/>/manual<br/>/support| directories with respective page components (*About*, *Home*, *Manual*, *Support*) |
 |/studyselection<br/>/studylist<br/>/studylistcontrols| directories with components for study selection (used on the start page) |
-|/common         | components/directives/pipes/services etc used by more then one component/service;<br/>contains `/trellising` directory and [Trellising Component](/vahub/front-end/VAHub-Front-End-Trellising-Component) responsible for displaying all plots in the system |
+|/common         | components/directives/pipes/services etc used by more then one component/service;<br/>contains `/trellising` directory and [Trellising Component](./VAHub-Front-End-Trellising-Component) responsible for displaying all plots in the system |
 |/configuration  | configuration service used to fetch environment settings (see [TODO: VAHub Branding](./VAHub-Branding))  |
 |/data           | services for fetching data from the back end using HTTP requests<br/>organized by \<plugin name\>/\<plot type\><br/>(see [State Management and Data Retrieval](./VAHub-State-Management-and-Data-Retrieval)) |
 |/filters        | all code related to filtering component and filtering functionality<br/>(see [TODO: Filtering Architecture Overview]()) |
@@ -74,7 +74,7 @@ Below is the list of `/app` inner directories and description of their contents.
 |/plugins        | components for rendering [plugins](/vahub/front-end/VAHub-Front-End-Plugins) |
 |/resolvers      | router resolvers (see [Angular Docs: Angular Router Resolve](https://angular.io/api/router/Resolve)) |
 |/security       | services for checking user permissions for viewing a dataset |
-|/session        | services for user authentication and session maintenance<br/>(see [Authentication and Security](/vahub/front-end/VAHub-Front-End-Authentication-and-Security)) |
+|/session        | services for user authentication and session maintenance<br/>(see [Authentication and Security](./VAHub-Front-End-Authentication-and-Security)) |
 
 ### /assets
 Contains project assets (images). Child directories are:
@@ -85,9 +85,9 @@ Contains project assets (images). Child directories are:
 Angular auxiliary directory with config files for different environments (see [Angular Docs: Configuring application environments](https://angular.io/guide/build#configuring-application-environments))
 
 ## See also
-* [Front End Arhitecture](/digital-ECMT/acuity-docker/wiki/VAHub-Front-End-Architecture)
-* [Front End Plugins](/digital-ECMT/acuity-docker/wiki/VAHub-Front-End-Plugins)
-* [Authentication and Security](/digital-ECMT/acuity-docker/wiki/VAHub-Front-End-Authentication-and-Security)
-* [State Management and Data Retrieval](/digital-ECMT/acuity-docker/wiki/VAHub-State-Management-and-Data-Retrieval)
-* [Trellising Component](/digital-ECMT/acuity-docker/wiki/VAHub-Front-End-Trellising-Component)
-* [Vahub Charts](/digital-ECMT/acuity-docker/wiki/vahub-charts)
+* [Front End Arhitecture](./VAHub-Front-End-Architecture)
+* [Front End Plugins](./VAHub-Front-End-Plugins)
+* [Authentication and Security](./VAHub-Front-End-Authentication-and-Security)
+* [State Management and Data Retrieval](./VAHub-State-Management-and-Data-Retrieval)
+* [Trellising Component](./VAHub-Front-End-Trellising-Component)
+* [Vahub Charts](./vahub-charts)

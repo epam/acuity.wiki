@@ -1,5 +1,5 @@
 Grid component (`<trellis-grid>`) shows trellised plots in a grid. Plots are shown in rows from left to right and then from top to bottom.  
-Plots are displayed with the help of [Plot component](/digital-ECMT/acuity-docker/wiki/VAHub-Front-End-Trellising-Plot-Component) (`<trellising-plot>`).
+Plots are displayed with the help of [Plot component](./VAHub-Front-End-Trellising-Plot-Component) (`<trellising-plot>`).
 
 ![Grid Component Structure](uploads/images/vahub/front-end/trellising-grid-structure.png)  
 [Grid Component Structure.svg](uploads/images/vahub/front-end/trellising-grid-structure.svg)  
@@ -27,5 +27,5 @@ Component inputs:
 The number of grid rows to display is calculated using 'actualLimit' and 'columns' parameters
 
 ## See also
-* [Trellising Component](/digital-ECMT/acuity-docker/wiki/VAHub-Front-End-Trellising-Component)
-* [Plot Component](/digital-ECMT/acuity-docker/wiki/VAHub-Front-End-Trellising-Plot-Component)
+* [Trellising Component](../VAHub-Front-End-Trellising-Component)
+* [Plot Component](./VAHub-Front-End-Trellising-Plot-Component)

@@ -1,4 +1,4 @@
-*'Plugin' term is described in [Project Terminology and Abbreviations#Plugin](/digital-ECMT/acuity-docker/wiki/VAHub-Front-End-Overview#plugin)*
+*'Plugin' term is described in [Project Terminology and Abbreviations#Plugin](./VAHub-Front-End-Overview#plugin)*
 
 
 The code for all plugins is located at the `/src/app/plugins` directory  
@@ -52,7 +52,7 @@ A plugin directory typically contains:
 
 ## Plugin Tab Template
 
-The majority of plugin tabs visualize data on plots using [trellising component](/digital-ECMT/acuity-docker/wiki/VAHub-Front-End-Trellising-Component). Trellising component encapsulates all trellising and plot rendering logic, hence for most plugin tabs the template is as simple as:
+The majority of plugin tabs visualize data on plots using [trellising component](./VAHub-Front-End-Trellising-Component). Trellising component encapsulates all trellising and plot rendering logic, hence for most plugin tabs the template is as simple as:
 ```
 <trellising-component [tabId]="..."></trellising-component>
 ```
@@ -67,4 +67,4 @@ There are several plugins that don't conform to the standard pattern. They are:
 - Cohort Editor plugin: allows to create a cohort — a number of subjects selected by the population attributes or existence of events that meet certain criteria
 
 ## See Next
-[Trellising Component](/digital-ECMT/acuity-docker/wiki/VAHub-Front-End-Trellising-Component)
+[Trellising Component](./VAHub-Front-End-Trellising-Component)

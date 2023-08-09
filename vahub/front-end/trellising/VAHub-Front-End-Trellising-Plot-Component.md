@@ -40,4 +40,4 @@ Each plot type is rendered by a specific component with the help of [Highcharts]
 
 
 ## See also
-* [Trellising Component](/digital-ECMT/acuity-docker/wiki/VAHub-Front-End-Trellising-Component)
+* [Trellising Component](./VAHub-Front-End-Trellising-Component)
