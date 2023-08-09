@@ -8,6 +8,6 @@
 * [How the baseline is calculated ](./How-the-baseline-is-calculated)  
 * [How to add a new item in Adverse Event ](./How-add-new-item-in-Adverse-Event) 
 * [How to determine the best value of Assessment of Response for Waterfall plot](./How-to-determine-the-best-value-of-Assessment-of-Response-for-Waterfall-plot)  
-* [Find Logs](./Find-Logs)
+* [Find Logs](./VAHub-Find-Logs)
 
 More information on QA process can be found at [link](./Using-Application)
