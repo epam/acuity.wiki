@@ -1,0 +1,5 @@
+FMTNAME,TYPE,START,END,LABEL
+AECAUS,x,Definitely Related,,Related
+AECAUS,x,Probably Related,,Probably Related
+AECAUS,x,Possibly Related,,Possibly Related
+AECAUS,x,Unlikely Related/Not Related,,Unlikely Related/Not Related

@@ -50,4 +50,4 @@ ACUITY is built upon three key components that work synergistically to enhance d
 
 [Admin UI (Clinical Data Mapping and Loading Application)](https://github.com/epam/acuity/wiki/Admin-UI-(Clinical-Data-Mapping-and-Loading-Application))
 
-[VA Hub ACUITY (Visual Analytics Hub for Clinical Trials)](https://github.com/epam/acuity/wiki/VA-Hub-ACUITY-(Visual-Analytics-Hub-for-Clinical-Trials))
+[VAHub ACUITY (Visual Analytics Hub for Clinical Trials)](https://github.com/epam/acuity/wiki/VAHub-ACUITY-(Visual-Analytics-Hub-for-Clinical-Trials))
