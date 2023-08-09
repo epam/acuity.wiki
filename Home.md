@@ -23,18 +23,18 @@ The system includes several applications:
 # Explore the documentation
 
 **VAHub**
-* [Overview](./VAHub-Overview)  
+* [Overview](./VAHub-ACUITY-(Visual-Analytics-Hub-for-Clinical-Trials))  
 * [Front end documentation](./VAHub-Front-End-Overview)
 * [Back end documentation](./VAHub-Back-End-Overview)
-* [QA process](./VAHub-Testing)
+* [QA process](./VAHub-Manual)
 
 **AdminUI**
-* [Overview](./AdminUI-Overview)
-* [QA process](./AdminUI-Testing)
+* [Overview](./Admin-UI-(Clinical-Data-Mapping-and-Loading-Application))
+* [QA process](./AdminUI-Manual)
 
 **VASecurity**
-* [Overview](./VASecurity-Overview)
-* [QA process](./VASecurity-QA)
+* [Overview](./VASecurity-(User-Access-Settings-Application))
+* [QA process](./VASecurity-Manual)
 
 **Database**
 * [Overview](./ACUITY-DB-overview)
