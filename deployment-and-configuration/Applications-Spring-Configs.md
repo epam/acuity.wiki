@@ -197,7 +197,7 @@ server:
 ## Azure SSO options
 
 SSO options have similar configurations, please refer to [Azure Setup](./Azure-Setup) section to manually set these configs or use 
-[corresponding scripts](https://github.com/digital-ECMT/acuity-deployment-scripts) to automate this process
+[corresponding scripts](https://github.com/epam/acuity/tree/main/clns-acuity-deployment-scripts) to automate this process
 ```yaml
 azure:
   resource:

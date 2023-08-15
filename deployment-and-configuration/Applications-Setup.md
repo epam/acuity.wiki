@@ -20,7 +20,7 @@ either locally or in Cloud.
 - if you plan to use some Microsoft Azure features (it may be user authentication with Azure AD, virtual machines, file storage in a storage account etc), you need an Azure account with corresponding privileges and configured items; please read [this article](Azure-Setup) to find out how to prepare them. 
 
 ## Deployment instruction
-### To quickly install application please refer to [repository](https://github.com/digital-ECMT/acuity-deployment-scripts) with deployment scripts.Below you are going to find some manual instructions which are already implemented in scripts
+To quickly install application please refer to [repository](https://github.com/epam/acuity/tree/main/clns-acuity-deployment-scripts) with deployment scripts.Below you are going to find some manual instructions which are already implemented in scripts
 
 ### Docker and Docker Compose installation
 *For Windows*:
@@ -30,11 +30,11 @@ either locally or in Cloud.
 - if Docker Compose version is earlier than *1.28.0*, you need update it. Download version *1.28.0* or later (e.g., *1.28.5* will serve) for Windows from its [releases page](https://github.com/docker/compose/releases) and place replace currently installed Docker Compose instance (normally `c:\Program Files\Docker\Docker\resources\bin\docker-compose.exe`); you may backup the old one, just in case.
 
 *For Ubuntu*:
-Please use [sh. script in repository](https://github.com/digital-ECMT/acuity-deployment-scripts/blob/master/app-components-installation/install-docker.sh)
+Please use [sh. script in repository](https://github.com/epam/acuity/blob/main/clns-acuity-deployment-scripts/app-components-installation/install-docker.sh)
 *For other OS*: please see Docker installation documentation.
 
 ### Images import
-You could create [docker images using source code](https://github.com/digital-ECMT/acuity-deployment-scripts/blob/master/app-components-installation/build-from-sources.sh) or pull them from ghcr.io as well. There are [convenience scipts](https://github.com/digital-ECMT/acuity-docker/tree/master/startup) which start application for given environment by pulling images
+You could create [docker images using source code](https://github.com/epam/acuity/blob/main/clns-acuity-deployment-scripts/app-components-installation/build-from-sources.sh) or pull them from ghcr.io as well. There are [convenience scipts](https://github.com/epam/acuity/tree/main/clns-acuity-docker/startup) which start application for given environment by pulling images
 
 ### ACUITY applications configuring
 Before running ACUITY, you may want to configure it to change some details. There are several kinds of configs placed in different subdirectories of `acuity-docker`:

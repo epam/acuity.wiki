@@ -33,8 +33,8 @@ in secrets of 3 repositories (VaHub,AdminUI,VaSecurity)
 ### Docker Images
 
 Docker images are primary sources to launch ACUITY app from your machines. Being updated on every source code change, they supply you with the most recent version of application.
-To launch ACUITY from images, please follow instructions in [acuity-deployment-scripts repository](https://github.com/digital-ECMT/acuity-deployment-scripts)
-and [acuity-docker repository](https://github.com/digital-ECMT/acuity-docker)
+To launch ACUITY from images, please follow instructions in [acuity-deployment-scripts directory](https://github.com/epam/acuity/tree/main/clns-acuity-deployment-scripts)
+and [acuity-docker directory](https://github.com/epam/acuity/tree/main/clns-acuity-docker)
 
 
 ### Docker Images. Build process
