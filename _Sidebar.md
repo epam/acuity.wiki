@@ -54,5 +54,4 @@
 * ["How to"](./Using-Application#how-to)
 ---
 
-[Get Help](./Home#how-to-get-help)  
-[Test report](./Test-Report)
+[Get Help](./Home#how-to-get-help)

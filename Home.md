@@ -50,8 +50,5 @@ The system includes several applications:
 **Using application**
 * ["How to"](./Using-Application#how-to)
 
-**General FAQ**
-* [Test report](./Test-Report)
-
 # How to get help
 [To be added]
